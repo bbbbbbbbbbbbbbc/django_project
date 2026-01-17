@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于我们 - 我的Django网站</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'application/css/style.css' %}">
+</head>
+<body>
+    <div class="container">
+        <h1>关于我们</h1>
+        <p>这是一个基于Django框架开发的网站示例</p>
+        <p>我们致力于提供优质的Web应用开发服务</p>
+        <p>这个项目展示了Django的基本功能和现代化的前端设计</p>
+        <a href="{% url 'hello' %}" class="btn">返回首页</a>
+    </div>
+    <footer>
+        <p>© 2026 Django项目示例</p>
+    </footer>
+</body>
+</html>
